@@ -346,6 +346,8 @@ saqr/
 كافة وثائق المشروع الهندسية متاحة داخل مجلد `files/`:
 
 * 📊 **[SAQR-Project-Explainer.pdf](files/SAQR-Project-Explainer.pdf):** العرض البصري التعريفي بالمنصة والقواعد الهندسية الذهبية.
+* 📊 **[SAQR Progress Report 1.pdf](files/Progress%20Reports/SAQR_Progress_Report.pdf):** تقرير تقدم المشروع الأول، بتاريخ 15 نوفمبر 2026.
+* 📄 **[SAQR First Draft.pdf](files/First%20Draft/SAQR%20First%20Draft.pdf):** التقرير الأولي الذي تم تسليمه عبر منصة Classter بتاريخ 3 ديسمبر 2026.
 * 📝 **[Project_Proposal_SAQR.pdf](files/Proposal/Project_Proposal_SAQR%20(1).pdf):** المقترح الأكاديمي المبدئي لمشروع التخرج.
 * 🎨 **[Official Brand Assets](files/saqr-banner.png):** الهوية البصرية الرسمية للمنصة — [الشعار الكامل (Banner)](files/saqr-banner.png) | [أيقونة التطبيق (App Icon)](files/saqr-icon.png) | [رمز الشعار (Emblem)](files/saqr-logo.png).
 
