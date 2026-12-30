@@ -1,7 +1,7 @@
 # SAQR | Brand Identity & Logo Rationale
 
 > **Document:** Brand identity rationale and usage guide  
-> **Project:** SAQR — Security Automated Query & Response  
+> **Project:** SAQR — Security Automated Quick Response  
 > **Current wordmark:** SAQR OPS  
 > **Tagline:** DETECT • CONTAIN • EXPLAIN  
 > **Version:** 1.0  
@@ -44,7 +44,7 @@ This is important to the identity. SAQR is not simply an antivirus, a bird masco
 
 ### 3.1 Official project name
 
-**SAQR — Security Automated Query & Response**
+**SAQR — Security Automated Quick Response**
 
 This is the expansion currently documented in the repository. The short name SAQR is retained as the primary identity because it is compact, memorable, and connected to the project's Arabic name, صقر.
 
@@ -336,7 +336,7 @@ From the repository root, a future page can embed the primary logo with a relati
 <p align="center">
   <img
     src="docs/brand/assets/saqr-primary.svg"
-    alt="SAQR OPS — Security Automated Query & Response"
+    alt="SAQR OPS — Security Automated Quick Response"
     width="900"
   />
 </p>
@@ -411,5 +411,5 @@ All sources below are public company pages or official product/brand materials. 
 
 ---
 
-**SAQR — Security Automated Query & Response**  
+**SAQR — Security Automated Quick Response**  
 *DETECT • CONTAIN • EXPLAIN*
