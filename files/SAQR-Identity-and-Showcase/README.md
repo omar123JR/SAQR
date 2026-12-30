@@ -1,22 +1,23 @@
 # SAQR Identity & Showcase
 
-هذا المجلد مخصص لحفظ الهوية البصرية الرسمية ومخرجات العرض الأكاديمي لمشروع SAQR.
+This directory consolidates the official SAQR visual identity and Semester 7 showcase assets.
 
-## الهوية البصرية
+## Brand identity
 
-- [دليل الهوية البصرية](../../../docs/brand/BRAND-IDENTITY.md)
-- [الشعار الأساسي](brand/saqr-primary.svg)
-- [الشعار الأساسي للخلفيات الداكنة](brand/saqr-primary-inverse.svg)
-- [رمز الشعار](brand/saqr-mark.svg)
-- [رمز الشعار للخلفيات الداكنة](brand/saqr-mark-inverse.svg)
+- Official project name: **SAQR — Security Automated Quick Response**
+- Wordmark: **SAQR OPS**
+- Tagline: **DETECT • CONTAIN • EXPLAIN**
+- Primary colors: Midnight `#081528`, Cyan `#00BCD4`, Amber `#F5A623`
+- [Full brand identity guide](../../docs/brand/BRAND-IDENTITY.md)
 
-الاسم المعتمد للمشروع: **SAQR — Security Automated Quick Response**  
-الشعار اللفظي: **DETECT • CONTAIN • EXPLAIN**
+The `brand/` directory contains the official vector logos and dark-background variants in SVG format.
 
-## مخرجات السيم 7
+## Semester 7 showcase
 
-يُحفظ العرض التقديمي والفيديو النهائيان في مجلدي `presentation/` و`video/` ضمن هذه الحزمة. النسخ عالية الجودة والملفات الأصلية محفوظة كحزمة تنزيل مرفقة مع تحديث المستودع.
+The `presentation/` and `video/` directories are reserved for the final presentation and enhanced showcase video. Their README files document the exact filenames used by the delivery bundle.
 
-## السيم 8
+To add the media binaries to a local clone, extract the provided `SAQR_Identity_and_Showcase_Semester7.zip` at the repository root, then commit the resulting files.
 
-هذا المجلد للأرشفة البصرية فقط. سجل التنفيذ الجديد ومهام السيم 8 موجودان في القسم المخصص داخل `README.md` الرئيسي.
+## Semester 8
+
+The Semester 7 implementation log is closed. New implementation records belong in the Semester 8 workspace in the root `README.md`.
