@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1380" height="300" viewBox="0 0 1380 300" role="img" aria-labelledby="title desc">
-  <title id="title">SAQR OPS — Security Automated Query &amp; Response</title>
+  <title id="title">SAQR OPS — Security Automated Quick Response</title>
   <desc id="desc">Transparent vector logo. A geometric S-shaped route, cyan response arrow, and amber incident marker sit beside the SAQR OPS wordmark.</desc>
   <g transform="translate(12 10)">
 
@@ -16,6 +16,6 @@
   <path d="M322 48 V252" fill="none" stroke="#D7DEE8" stroke-width="2"/>
   <text x="370" y="145" font-family="Arial, Helvetica, sans-serif" font-size="122" font-weight="800" letter-spacing="7" fill="#081528">SAQR</text>
   <text x="790" y="145" font-family="Arial, Helvetica, sans-serif" font-size="122" font-weight="800" letter-spacing="7" fill="#00BCD4">OPS</text>
-  <text x="376" y="194" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="2.5" fill="#536275">SECURITY AUTOMATED QUERY &amp; RESPONSE</text>
+  <text x="376" y="194" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="2.5" fill="#536275">SECURITY AUTOMATED QUICK RESPONSE</text>
   <text x="376" y="246" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3.8" fill="#00BCD4">DETECT  •  CONTAIN  •  EXPLAIN</text>
 </svg>
